@@ -1,0 +1,169 @@
+.header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+  margin-top: 8px;
+}
+
+.navBtn {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  padding: 6px;
+  cursor: pointer;
+  color: var(--color-text);
+  display: flex;
+  transition: background 0.15s;
+}
+
+.navBtn:hover {
+  background: #f3f4f6;
+}
+
+.monthTitle {
+  font-size: 16px;
+  font-weight: 700;
+  flex: 1;
+}
+
+.newBtn {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 14px;
+  background: var(--color-primary);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.newBtn:hover {
+  background: #4f46e5;
+}
+
+.layout {
+  display: flex;
+  gap: 20px;
+}
+
+.calendarMain {
+  flex: 1;
+  background: var(--color-surface);
+  border-radius: 14px;
+  border: 1px solid var(--color-border);
+  overflow: hidden;
+}
+
+.dayNames {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.dayName {
+  text-align: center;
+  padding: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+.week {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+}
+
+.cell {
+  min-height: 80px;
+  padding: 4px 6px;
+  border-right: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+  position: relative;
+}
+
+.cell:nth-child(7n) {
+  border-right: none;
+}
+
+.otherMonth {
+  opacity: 0.3;
+}
+
+.today {
+  background: #eef2ff;
+}
+
+.dayNum {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+.today .dayNum {
+  color: var(--color-primary);
+}
+
+.taskDots {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px;
+  margin-top: 4px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.more {
+  font-size: 10px;
+  color: var(--color-text-muted);
+}
+
+.sidePanel {
+  width: 200px;
+  flex-shrink: 0;
+}
+
+.panelTitle {
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.panelEmpty {
+  font-size: 12px;
+  color: var(--color-text-muted);
+}
+
+.panelList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.panelItem {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+}
+
+.panelDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.panelDate {
+  color: var(--color-text-muted);
+  font-size: 11px;
+  min-width: 28px;
+}
